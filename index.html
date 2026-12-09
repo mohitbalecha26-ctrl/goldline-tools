@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goldline Tools — Creator tools, skills &amp; repos</title>
+<meta name="description" content="Creator tools and skills made by Goldline — tested on our own channels. ReelTadka fast-cut reel skill, Shorts title scorer, browser extensions.">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<!-- Razorpay checkout.js is NOT loaded: Payment Links need no key.
+     See SETUP.md §5 before enabling any checkout.js integration. -->
+</head>
+<body>
+
+<header class="site">
+  <a class="brand" href="index.html">GOLDLINE <span>TOOLS</span></a>
+  <nav>
+    <a href="index.html">Store</a>
+    <a href="reeltadka.html">ReelTadka</a>
+    <a href="#how">How buying works</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<div class="wrap">
+
+  <section class="hero">
+    <div class="flame">🔥</div>
+    <h1>Tools we use.<br><span>Skills we tested.</span></h1>
+    <p class="lead">Every product here is <b>our own work</b> — built for our own channels
+    (Goldline, Billi Dil Se, History Ledger) and tested before it is sold.
+    No resold skills, no copied tools, no subscriptions. <b>Buy once, use forever.</b></p>
+  </section>
+
+  <div class="section">Featured — buy now</div>
+
+  <a class="card featured" href="reeltadka.html">
+    <div class="row">
+      <span class="name">ReelTadka</span>
+      <span class="badge soon" data-price-badge>₹35 • LAUNCH ₹30</span>
+    </div>
+    <p class="desc">Talking-head take ko 30 second mein fast-cut 9:16 reel mein badlo.
+    Hook pehle 3 second mein, har ~1.5 second par cut, har daava screen par proof
+    card ke saath — sirf ffmpeg + Python se. Ek Claude skill, 7 tested rules.</p>
+    <p class="meta">Claude skill (SKILL.md + 2 scripts) &nbsp;•&nbsp; Tested 9 Dec 2026 &nbsp;•&nbsp; <span class="price" data-price-now>₹35</span></p>
+  </a>
+
+  <div style="margin-top:14px;">
+    <button class="btn buy-btn" disabled data-coming-soon="Buy ReelTadka — coming soon">Buy ReelTadka</button>
+    <p class="btn-note">Payments go live soon — this button switches on as soon as the Razorpay link is added. Till then, read the full details on the product page.</p>
+  </div>
+
+  <div class="section">Free — live now</div>
+
+  <a class="card" href="https://github.com/mohitbalecha26-ctrl/shorts-title-scorer" target="_blank" rel="noopener">
+    <div class="row">
+      <span class="name">Shorts Title Scorer</span>
+      <span class="badge free">FREE • GITHUB</span>
+    </div>
+    <p class="desc">Score your YouTube Shorts titles 0–100 before you post.
+    Hindi + English, zero dependencies, open source.</p>
+  </a>
+
+  <div class="section">Coming soon</div>
+
+  <div class="card disabled">
+    <div class="row">
+      <span class="name">ShortsScore — browser extension</span>
+      <span class="badge soon">COMING SOON</span>
+    </div>
+    <p class="desc">YouTube Shorts title + thumbnail scorer, right in your browser.
+    Free core, fully local. Chrome / Edge / Firefox.</p>
+  </div>
+
+  <div class="card disabled">
+    <div class="row">
+      <span class="name">StepSnap</span>
+      <span class="badge soon">COMING SOON</span>
+    </div>
+    <p class="desc">Record once, guide ready in seconds. Click-by-click SOPs with
+    screenshots — no signup, fully local.</p>
+  </div>
+
+  <div class="card disabled">
+    <div class="row">
+      <span class="name">AISwitch</span>
+      <span class="badge soon">COMING SOON</span>
+    </div>
+    <p class="desc">AI ki limit khatam? Ek click mein dusre AI par shift ho jao —
+    last prompt saath le jaata hai. 8 AI chats supported.</p>
+  </div>
+
+  <div class="card disabled">
+    <div class="row">
+      <span class="name">ShortsScore — Android app</span>
+      <span class="badge soon">COMING SOON</span>
+    </div>
+    <p class="desc">Title scorer + thumbnail checker on your phone. Same engine as
+    the extension, on-device, no server.</p>
+  </div>
+
+  <h2 id="how">How buying <span>works</span></h2>
+  <ol class="steps">
+    <li><b>Pay <span data-price-pay>₹35</span></b> — Razorpay secure checkout. No account needed.</li>
+    <li><b>Instant download</b> — payment ke baad turant zip download link milega. Koi waiting nahi.</li>
+    <li><b>Install in 5 minutes</b> — INSTALL.md kholo, quick test chalao, pehli reel banao.</li>
+  </ol>
+  <p class="body" style="margin-top:12px;">Koi subscription nahi, koi server nahi, koi account nahi.
+  Ek baar khareedo, hamesha use karo — files tumhari hain.</p>
+
+  <h2 id="faq">FAQ</h2>
+  <div class="faq">
+    <details>
+      <summary>Refund milega?</summary>
+      <p>Digital product hai, isliye refund nahi. Install mein problem ho to
+      INSTALL.md ka troubleshooting table dekho — usmein har common problem ka fix hai.
+      Product jaisa listing mein likha hai, waisa hi milega; waisa na mile to
+      Instagram @goldlinewisdom par DM karo.</p>
+    </details>
+    <details>
+      <summary>Ye skill kya hai — file kis format mein milegi?</summary>
+      <p>Ek zip file: <b>SKILL.md</b> (poori method), 2 Python scripts
+      (proof cards + reel builder), example beat table, README + INSTALL guide,
+      aur demo reel. Claude Code mein skill folder daalo aur chalao.</p>
+    </details>
+    <details>
+      <summary>Mujhe kya chahiye isko chalane ke liye?</summary>
+      <p>Claude Code (computer par), ffmpeg + ffprobe (free), Python 3.9+ aur Pillow (free).
+      Whisper optional hai (recommended). Koi paid tool nahi chahiye.</p>
+    </details>
+    <details>
+      <summary>Kya ye kisi aur ki skill ka copy hai?</summary>
+      <p>Nahi. Ye poori tarah original kaam hai — apne test (9 Dec 2026) aur apne
+      channels ke experience se bana hai. Kisi aur ki skill, code ya brand copy
+      nahi kiya gaya.</p>
+    </details>
+    <details>
+      <summary>Payment abhi kyun nahi ho rahi?</summary>
+      <p>Store taiyaar hai, payment link lagna baaki hai — Razorpay KYC complete hote hi
+      Buy button on ho jayega. Tab tak product page par details padh sakte ho.</p>
+    </details>
+  </div>
+
+  <div class="notice">
+    <b>Honest note:</b> jo product "Coming soon" hai, wo abhi khareeda nahi ja sakta —
+    uska button kabhi payment nahi lega. Jo live hai, wahi bikta hai.
+  </div>
+
+</div>
+
+<footer class="site">
+  Made by <a href="https://www.youtube.com/channel/UC4_o-TUhAqTI6nBv4Kb1HaQ" target="_blank" rel="noopener">Goldline</a> •
+  Instagram <a href="https://www.instagram.com/goldlinewisdom/" target="_blank" rel="noopener">@goldlinewisdom</a> •
+  GitHub <a href="https://github.com/mohitbalecha26-ctrl" target="_blank" rel="noopener">mohitbalecha26-ctrl</a><br>
+  No ads, no data selling. <span data-currency-note>Prices in INR (₹).</span>
+</footer>
+
+</body>
+</html>
