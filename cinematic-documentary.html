@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cinematic Documentary — Voiceover to film skill | Goldline Tools</title>
+<meta name="description" content="Cinematic Documentary — a Claude skill that turns one voiceover audio file into a finished 1920×1080 cinematic documentary film. Archival photos in polaroid frames, red typewriter tags, big years, greyscale map explainers, film grain, music and SFX.">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<!-- Razorpay checkout.js is NOT loaded: Payment Links need no key.
+     See SETUP.md §5 before enabling any checkout.js integration. -->
+</head>
+<body>
+
+<header class="site">
+  <a class="brand" href="index.html">GOLDLINE <span>TOOLS</span></a>
+  <nav>
+    <a href="index.html">Store</a>
+    <a href="cinematic-documentary.html">Cinematic Documentary</a>
+    <a href="reeltadka.html">ReelTadka</a>
+    <a href="index.html#how">How buying works</a>
+    <a href="index.html#faq">FAQ</a>
+  </nav>
+</header>
+
+<div class="wrap-narrow">
+
+  <section class="hero">
+    <h1>Cinematic <span>Documentary</span></h1>
+    <p class="lead">Ek voiceover audio file se <b>poori cinematic documentary film</b> —
+    1920×1080, 30 fps. Purani tasveerein polaroid frames mein, laal typewriter tags,
+    bade saal, greyscale map explainers, film grain, music aur sound effects — sab automatic.</p>
+  </section>
+
+  <div class="price-block">
+    <span class="now" data-price-now data-product="cinematic">₹35</span>
+  </div>
+
+  <div style="margin: 18px 0 4px;">
+    <button class="btn buy-btn" disabled data-coming-soon="Buy — coming soon" data-product="cinematic">Buy Cinematic Documentary</button>
+    <p class="btn-note">Payments go live soon — this button switches on as soon as the Razorpay link is added.</p>
+  </div>
+
+  <!-- ================= DEMO SLOT =================
+       STATUS: placeholder. The ₹35 promo Reel is the ad for this
+       skill, not a sample documentary made with it. A verified
+       sample documentary (made with the skill) is not banked yet.
+       SWAP-IN (when verified): delete this whole <div class="demo-slot">
+       and put a <video> element here pointing at the verified sample
+       (16:9, in demo/). Never ship an unverified demo as if it were
+       the product demo.
+       ============================================== -->
+  <div class="demo-slot" id="demo-slot">
+    <div class="play">▶</div>
+    <p><b>Sample documentary — jald aa rahi hai</b></p>
+    <p>Isi skill se bani hui asli documentary hogi — verification ke saath.</p>
+    <small>Demo yahan isliye nahi hai kyunki wo abhi verify nahi hui. Fake demo kabhi nahi.</small>
+  </div>
+
+  <h2>What's <span>inside</span></h2>
+  <p class="body">Ek zip — ye sab milega:</p>
+  <ul class="clean">
+    <li><code>SKILL.md</code> — <b>poori skill:</b> 10-step workflow, style rules, QC gates</li>
+    <li><code>scripts/setup.sh</code> — dependencies install + map data download</li>
+    <li><code>scripts/transcribe.py</code> — voiceover ko word timings mein badlo (Whisper)</li>
+    <li><code>scripts/source_images.py</code> — internet se asli images dhoondo aur lao</li>
+    <li><code>scripts/docrender.py</code> — shots.json se final video render karo</li>
+    <li><code>scripts/sound.py</code> — music + SFX mix karo</li>
+    <li><code>references/</code> — style guide, shot schema, poora Tesla example (50 s)</li>
+    <li><code>README.md</code> + <code>INSTALL.md</code> — install + pehli film 5 minute mein</li>
+  </ul>
+
+  <h2>How it <span>works</span></h2>
+  <ol class="steps">
+    <li><b>Voiceover do</b> — ek audio file, 10 second se kuch minute tak.</li>
+    <li><b>Transcribe karo</b> — Whisper har word ka time nikaalta hai.</li>
+    <li><b>Shots plan karo</b> — har sentence ek shot (3–6 s), tag words + saal + transition.</li>
+    <li><b>Images lao</b> — internet se asli photos (public domain / CC0 pehle), maps ke liye real coordinates.</li>
+    <li><b>Render karo</b> — polaroid frames, typewriter tags, map explainers, grain — sab automatic.</li>
+    <li><b>Sound mix karo</b> — generated music + SFX, voiceover ke saath.</li>
+    <li><b>QC karo, deliver karo</b> — final MP4 + <code>credits.json</code> (description ke liye).</li>
+  </ol>
+
+  <h2>What you <span>need</span></h2>
+  <ul class="clean">
+    <li><b>Claude Code</b> (computer par — Claude.ai web par nahi chalegi)</li>
+    <li><b>ffmpeg</b> (free)</li>
+    <li><b>Python 3.9+</b> + numpy, scipy, pillow, shapely, faster-whisper (setup script install karta hai)</li>
+    <li><b>Internet</b> — images Wikimedia se aati hain</li>
+    <li>Apni <b>voiceover audio file</b> — awaaz kaisi bhi ho, farak nahi padta</li>
+  </ul>
+
+  <h2>Honest <span>limits</span></h2>
+  <ul class="ticks">
+    <li><b>Ye hai:</b> ek voiceover se poori documentary banane wala workflow — photos, maps, tags, music, SFX.</li>
+    <li><b>Ye hai:</b> aapki apni narration par chalne wala tool — film skill banata hai, aap nahi.</li>
+    <li class="no"><b>Ye nahi hai:</b> footage / face / voice generator — narration aur awaaz aapki honi chahiye.</li>
+    <li class="no"><b>Ye nahi hai:</b> 9:16 vertical renderer — output fixed 1920×1080 (16:9) hai.</li>
+    <li class="no"><b>Ye nahi hai:</b> instant — render mein ~3 minute lagte hain har 50 second ke liye.</li>
+    <li class="no"><b>Ye nahi hai:</b> kisi aur ki skill ka copy — poori tarah original kaam hai.</li>
+  </ul>
+
+  <h2>Refund &amp; <span>support</span></h2>
+  <p class="body">Digital product hai, isliye <b>refund nahi</b>. Install mein problem ho to
+  INSTALL.md ka troubleshooting table dekho.
+  Product jaisa yahan likha hai, waisa hi milega; waisa na mile to Instagram
+  <a href="https://www.instagram.com/goldlinetools/" target="_blank" rel="noopener">@goldlinetools</a> par DM karo.</p>
+
+  <div style="margin-top: 26px;">
+    <button class="btn buy-btn" disabled data-coming-soon="Buy — coming soon" data-product="cinematic">Buy Cinematic Documentary</button>
+    <p class="btn-note">Buy once, use forever. No subscription.</p>
+  </div>
+
+  <p style="text-align:center; margin-top: 18px;"><a href="index.html">← Back to store</a></p>
+
+</div>
+
+<footer class="site">
+  Made by <a href="https://www.youtube.com/channel/UC4_o-TUhAqTI6nBv4Kb1HaQ" target="_blank" rel="noopener">Goldline</a> •
+  Instagram <a href="https://www.instagram.com/goldlinetools/" target="_blank" rel="noopener">@goldlinetools</a> •
+  GitHub <a href="https://github.com/mohitbalecha26-ctrl" target="_blank" rel="noopener">mohitbalecha26-ctrl</a><br>
+  No ads, no data selling. <span data-currency-note>Prices in INR (₹).</span>
+</footer>
+
+</body>
+</html>
