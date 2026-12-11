@@ -54,7 +54,7 @@ var STORE_CONFIG = {
   // --- PAYMENT LINKS (fill to go live — one per currency, per product) ---
   RAZORPAY_PAYMENT_LINK: "",       // ReelTadka ₹ link, e.g. "https://rzp.io/l/xxxxxxxxxxxxxx" (₹35)
   RAZORPAY_PAYMENT_LINK_USD: "",   // ReelTadka $ link, e.g. "https://rzp.io/l/yyyyyyyyyyyyyy" ($1)
-  RAZORPAY_PAYMENT_LINK_CINEMATIC: "",     // Cinematic Documentary ₹ link (₹35)
+  RAZORPAY_PAYMENT_LINK_CINEMATIC: "https://rzp.io/rzp/p8U2FMDr",     // Cinematic Documentary ₹ link (₹35) — LIVE 11 Dec 2026, plink_UApZ9GWy19n8pS, ref CINEMATIC-001
   RAZORPAY_PAYMENT_LINK_CINEMATIC_USD: "", // Cinematic Documentary $ link ($1)
   TOPMATE_FALLBACK_URL: "",        // e.g. "https://topmate.io/mohitbalecha26/reeltadka" (INR only)
 
