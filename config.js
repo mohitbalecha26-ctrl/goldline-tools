@@ -54,8 +54,9 @@ var STORE_CONFIG = {
   // --- PAYMENT LINKS (fill to go live — one per currency, per product) ---
   RAZORPAY_PAYMENT_LINK: "",       // ReelTadka ₹ link, e.g. "https://rzp.io/l/xxxxxxxxxxxxxx" (₹35)
   RAZORPAY_PAYMENT_LINK_USD: "",   // ReelTadka $ link, e.g. "https://rzp.io/l/yyyyyyyyyyyyyy" ($1)
-  RAZORPAY_PAYMENT_LINK_CINEMATIC: "https://rzp.io/rzp/p8U2FMDr",     // Cinematic Documentary ₹ link (₹35) — LIVE 11 Dec 2026, plink_UApZ9GWy19n8pS, ref CINEMATIC-001
+  RAZORPAY_PAYMENT_LINK_CINEMATIC: "https://rzp.io/rzp/p8U2FMDr",     // Cinematic Documentary ₹ link (₹35) — LIVE 11 Dec 2026, plink_UApZ9GWy19n8pS, ref CINEMATIC-001. BACKUP ONLY since 12 Dec 2026: Topmate auto-delivers the file, Razorpay does not.
   RAZORPAY_PAYMENT_LINK_CINEMATIC_USD: "", // Cinematic Documentary $ link ($1)
+  TOPMATE_CINEMATIC_URL: "https://topmate.io/goldlinetools/2455515", // Cinematic Documentary on Topmate (₹35) — LIVE 12 Dec 2026, ZIP auto-delivery. INR buy buttons point here first.
   TOPMATE_FALLBACK_URL: "",        // e.g. "https://topmate.io/mohitbalecha26/reeltadka" (INR only)
 
   // --- RAZORPAY CHECKOUT.JS STUB (advanced, optional) ---
@@ -122,7 +123,8 @@ function productFor(el) {
   function linkFor(currency, key) {
     if (key === "cinematic") {
       if (currency === "usd") return STORE_CONFIG.RAZORPAY_PAYMENT_LINK_CINEMATIC_USD || null;
-      return STORE_CONFIG.RAZORPAY_PAYMENT_LINK_CINEMATIC || null;
+      // Topmate first: payment ke baad file auto-deliver hoti hai.
+      return STORE_CONFIG.TOPMATE_CINEMATIC_URL || STORE_CONFIG.RAZORPAY_PAYMENT_LINK_CINEMATIC || null;
     }
     if (currency === "usd") return STORE_CONFIG.RAZORPAY_PAYMENT_LINK_USD || null;
     if (STORE_CONFIG.RAZORPAY_PAYMENT_LINK) return STORE_CONFIG.RAZORPAY_PAYMENT_LINK;
